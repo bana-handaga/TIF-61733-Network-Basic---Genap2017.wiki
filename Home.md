@@ -55,7 +55,7 @@ Network has no boundary and supports the way we:
 
 ## 1.2 LANs, WANs, and the Internet
 
-Network Components
+> Network Components
 
 ### End Devices
 
