@@ -33,11 +33,8 @@ Network has no boundary and supports the way we:
 * Work
 * Play
 
-***
 
 ## Providing Resources in a Network
-
-***
 
 ### Networks of Many Sizes
 
@@ -55,3 +52,7 @@ Network has no boundary and supports the way we:
 * Computers can be both server and client at the same time.
 * What are the advantages?
 * What are the disadvantages?
+
+## 1.2 LANs, WANs, and the Internet
+
+
