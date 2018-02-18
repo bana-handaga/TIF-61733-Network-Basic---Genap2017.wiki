@@ -32,3 +32,26 @@ Network has no boundary and supports the way we:
 * Communicate
 * Work
 * Play
+
+***
+
+## Providing Resources in a Network
+
+***
+
+### Networks of Many Sizes
+
+* Small Home / Office Networks
+* Medium to Large Networks
+* World Wide Network
+
+### Clients and Servers
+
+* Clients request and display information
+* Servers provide information to other devices on the network
+
+### Peer-to-Peer
+
+* Computers can be both server and client at the same time.
+* What are the advantages?
+* What are the disadvantages?
