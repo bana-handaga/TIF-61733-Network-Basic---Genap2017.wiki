@@ -55,4 +55,31 @@ Network has no boundary and supports the way we:
 
 ## 1.2 LANs, WANs, and the Internet
 
+Network Components
 
+### End Devices
+
+* Either the source or destination of a message
+* Name some end devices
+
+### Intermediary Network Devices
+
+* Connect multiple individual networks to form an internetwork
+* Connect the individual end devices to the network
+* Ensure data flows across the network
+* Provide connectivity
+
+### Network Media
+
+* Provide the pathway for data transmission
+* Interconnect devices
+* Name the three types of media
+
+### Network Representations
+
+* What do the symbols represent?
+
+### Topology Diagrams
+
+* Physical
+* Logical
